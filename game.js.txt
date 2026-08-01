@@ -1,0 +1,38 @@
+class GameScene extends Phaser.Scene {
+    constructor() {
+        super('GameScene');
+    }
+
+    preload() {
+        // Load assets here later
+    }
+
+    create() {
+        this.add.text(20, 20, 'Forklift Sim Architecture Ready!', { 
+            font: '24px Arial', 
+            fill: '#ffffff' 
+        });
+        
+        // This is where we will build the VehicleManager, CargoManager, etc.
+    }
+
+    update() {
+        // Main game loop
+    }
+}
+
+const config = {
+    type: Phaser.AUTO,
+    width: 800,
+    height: 600,
+    physics: {
+        default: 'arcade',
+        arcade: {
+            gravity: { y: 300 },
+            debug: true
+        }
+    },
+    scene: [GameScene]
+};
+
+const game = new Phaser.Game(config);

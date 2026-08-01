@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forklift Sim v0.5</title>
+    <!-- Load Phaser directly from the cloud -->
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+</head>
+<body style="margin: 0; background-color: #222;">
+    <!-- Your game code goes here -->
+    <script src="game.js"></script>
+</body>
+</html>
